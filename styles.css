@@ -1,0 +1,145 @@
+:root [center]{
+    align-self: center;
+    text-align: center;
+    
+}
+:root [bg="red"]{
+    background-color: red;
+}
+:root [bg="orange"]{
+    background-color: orange;
+}
+:root [bg="yellow"]{
+    background-color: yellow;
+}
+:root [bg="green"]{
+    background-color: green;
+}
+:root [bg="blue"]{
+    background-color: blue;
+}
+:root [bg="purple"]{
+    background-color: purple;
+}
+:root [bg="light red"]{
+    background-color: rgb(255, 128, 128);
+}
+:root [bg="light orange"]{
+    background-color: rgb(255, 202, 105);
+}
+:root [bg="light yellow"]{
+    background-color: rgb(223, 223, 144);
+}
+:root [bg="light green"]{
+    background-color: rgb(64, 121, 64);
+    
+    
+}
+:root [bg="light blue"]{
+    background-color: rgb(64, 64, 188);
+}
+:root [bg="light purple"]{
+    background-color: rgb(168, 44, 168);
+}
+:root [color="red"]{
+    color: red;
+}
+:root [color="orange"]{
+    color: orange;
+}
+:root [color="yellow"]{
+    color: yellow;
+}
+:root [color="green"]{
+    color: green;
+}
+:root [color="blue"]{
+    color: blue;
+}
+:root [color="purple"]{
+    color: purple;
+}
+:root [color="light red"]{
+    color: rgb(255, 128, 128);
+}
+:root [color="light orange"]{
+    color: rgb(255, 202, 105);
+}
+:root [color="light yellow"]{
+    color: rgb(223, 223, 144);
+}
+:root [color="light green"]{
+    color: rgb(175, 255, 175);
+    
+    
+}
+:root [color="light blue"]{
+    color: rgb(64, 64, 188);
+}
+:root [color="light purple"]{
+    color: rgb(168, 44, 168);
+}
+:root [link]{
+    color: black;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+:root{
+    --primary-color: #00FF00;
+    --secondary-color: #FE61AA;
+    --ternary-color: #D19C1D;
+}
+
+.style {
+  
+  font-family: "Just Another Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.7283em;
+}
+nav ul{
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+}
+header{
+    
+    top: 0%;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+#banner{
+    background-image: url(picturetwo.jpg);
+    background-position: 50% 30%;
+    height: 50vw;
+    
+}
+#data > *{
+    background-color: var(--secondary-color);
+}
+#data{
+    background-color: var(--ternary-color);
+}
+@media screen and (max-width:991px){
+    #data{
+        background-color: transparent;
+    }
+    #more_data{
+        background-color: transparent;
+    }
+}
+h3{
+    text-transform: capitalize;
+}
+section ul{
+    list-style-type: none;
+}
+@media screen and (max-width:375px){
+    form #message_area label{
+        margin-left: -1000000000000px;
+    }
+}
+
